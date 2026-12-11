@@ -15,7 +15,7 @@
 ```text
 / (корень)
 ├── README.md                            # Описание приложения
-├── etc/                                 # Системные конфиги Linux (/etc/)
+├── etc/                                 # --
 │   ├── odbc.ini                         # Настройка драйвера PostgreSQL Unicode (/etc/odbc.ini)
 │   └── asterisk/                        # Конфигурационные файлы АТС (/etc/asterisk/)
 │       ├── cdr_adaptive_odbc.conf       # Выгрузка истории звонков (CDR) в PostgreSQL
